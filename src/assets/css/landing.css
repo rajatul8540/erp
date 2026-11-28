@@ -1,0 +1,28 @@
+.section-wrap {
+    width: min(100% - 2.5rem, 74rem);
+    margin-inline: auto;
+}
+
+.hero-image-fallback {
+    background:
+        radial-gradient(circle at 76% 17%, rgb(203 238 184 / 60%), transparent 32%),
+        linear-gradient(145deg, #d8e9d8 0%, #9fbd9e 42%, #345b45 100%);
+}
+
+.image-fallback {
+    background: linear-gradient(145deg, #dfece3 0%, #a7c0a7 50%, #4c6d56 100%);
+}
+
+.text-balance {
+    text-wrap: balance;
+}
+
+.mobile-menu-open {
+    overflow: hidden;
+}
+
+@media (max-width: 640px) {
+    .section-wrap {
+        width: min(100% - 2rem, 74rem);
+    }
+}
