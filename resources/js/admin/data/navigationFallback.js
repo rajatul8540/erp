@@ -1,0 +1,32 @@
+export const navigationFallback = [
+    {
+        id: 'analytics-fallback',
+        menuName: 'Analytics',
+        menuUrl: '/dashboard/analytics',
+        icon: 'ChartNoAxesCombined',
+        parentId: null,
+        sortOrder: 1,
+        isActive: true,
+        children: [],
+    },
+    {
+        id: 'users-fallback',
+        menuName: 'Users',
+        menuUrl: '/users',
+        icon: 'Users',
+        parentId: null,
+        sortOrder: 2,
+        isActive: true,
+        children: [],
+    },
+    {
+        id: 'form-templates-fallback',
+        menuName: 'Form Templates',
+        menuUrl: '/form-templates',
+        icon: 'ClipboardList',
+        parentId: null,
+        sortOrder: 3,
+        isActive: true,
+        children: [],
+    },
+];

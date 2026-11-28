@@ -7,3 +7,5 @@ Route::get('/', function () {
 })->name('home');
 
 Route::view('/login', 'welcome')->name('login');
+
+Route::view('/{path}', 'welcome')->where('path', '^(?!api(?:/|$)).*');

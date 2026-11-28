@@ -1,0 +1,28 @@
+.admin-badge {
+    display: inline-flex;
+    min-height: 1.5rem;
+    align-items: center;
+    gap: .3125rem;
+    padding: .1875rem .5rem;
+    border-radius: var(--radius-pill);
+    background: var(--theme-light-green);
+    color: var(--theme-dark-green);
+    font-size: .625rem;
+    font-weight: 650;
+    line-height: 1.2;
+}
+
+.admin-badge--success {
+    background: var(--theme-success-soft);
+    color: var(--theme-primary);
+}
+
+.admin-badge--warning {
+    background: var(--theme-warning-soft);
+    color: var(--theme-warning);
+}
+
+.admin-badge--danger {
+    background: var(--theme-danger-soft);
+    color: var(--theme-danger);
+}

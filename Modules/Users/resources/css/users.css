@@ -1,0 +1,116 @@
+.users-page__actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.users-summary {
+    display: flex;
+    min-height: 5.625rem;
+    max-width: 19rem;
+    align-items: center;
+    gap: .8125rem;
+    margin-bottom: 1.25rem;
+    padding: 1rem 1.125rem;
+}
+
+.users-summary__icon {
+    display: grid;
+    width: 2.375rem;
+    height: 2.375rem;
+    flex: 0 0 auto;
+    place-items: center;
+    border-radius: var(--radius-control);
+    background: var(--theme-light-green);
+    color: var(--theme-primary);
+    font-size: 1.4375rem;
+}
+
+.users-summary__label,
+.users-summary__value {
+    display: block;
+}
+
+.users-summary__label {
+    margin-bottom: .1875rem;
+    color: var(--theme-muted);
+    font-size: .6875rem;
+}
+
+.users-summary__value {
+    color: var(--theme-dark-green);
+    font-size: 1.3125rem;
+    font-weight: 700;
+}
+
+.users-summary__note {
+    align-self: flex-end;
+    margin: 0 0 .3125rem auto;
+    color: var(--theme-muted);
+    font-size: .625rem;
+}
+
+.users-form__panel {
+    margin-bottom: 1.25rem;
+}
+
+.users-details-panel {
+    margin-bottom: 1.25rem;
+}
+
+.users-copy {
+    display: grid;
+    gap: .25rem;
+}
+
+.users-copy strong {
+    color: var(--theme-dark-green);
+    font-size: .75rem;
+    font-weight: 600;
+}
+
+.users-copy small {
+    color: var(--theme-muted);
+    font-size: .625rem;
+}
+
+.users-cell {
+    display: flex;
+    align-items: center;
+    gap: .6875rem;
+}
+
+.users-avatar {
+    display: grid;
+    width: 2.1875rem;
+    height: 2.1875rem;
+    flex: 0 0 auto;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--theme-light-green);
+    color: var(--theme-dark-green);
+    font-size: .75rem;
+    font-weight: 700;
+}
+
+.users-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+}
+
+@media (max-width: 640px) {
+    .users-summary {
+        max-width: none;
+    }
+
+    .users-page__actions {
+        align-items: flex-start;
+    }
+
+    .users-actions {
+        gap: .625rem;
+    }
+}

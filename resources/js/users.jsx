@@ -1,7 +1,8 @@
 import React from 'react';
 import { createRoot } from 'react-dom/client';
-import UsersApp from '../../Modules/Users/resources/assets/js/UsersApp.jsx';
-import '../../Modules/Users/resources/assets/css/users.css';
+import '../css/shared/theme.css';
+import UsersApp from '../../Modules/Users/resources/js/UsersApp.jsx';
+import '../../Modules/Users/resources/css/users.css';
 
 const rootElement = document.getElementById('users-app');
 

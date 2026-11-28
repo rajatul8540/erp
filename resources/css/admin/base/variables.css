@@ -1,0 +1,16 @@
+.admin-shell {
+    --admin-space-1: .25rem;
+    --admin-space-2: .5rem;
+    --admin-space-3: .75rem;
+    --admin-space-4: 1rem;
+    --admin-space-5: 1.5rem;
+    --admin-space-6: 2rem;
+    --admin-sidebar-width: 17.875rem;
+    --admin-sidebar-small: 4.875rem;
+    --admin-topbar-height: 4.75rem;
+    --admin-content-max: 100rem;
+    --admin-radius-sm: var(--theme-radius-control);
+    --admin-radius-card: var(--radius-card);
+    --admin-shadow-card: var(--theme-shadow-card);
+    --admin-shadow-floating: var(--theme-shadow-header);
+}

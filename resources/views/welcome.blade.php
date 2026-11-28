@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="theme-color" content="#ffffff">
+        <meta name="theme-color" content="white">
         @php($isLoginPage = request()->routeIs('login'))
         <meta name="description" content="{{ $isLoginPage ? 'Sign in to your SolarPulse account.' : 'Monitor, understand, and optimize your solar energy production with intelligent real-time insights from SolarPulse.' }}">
         <meta name="robots" content="{{ $isLoginPage ? 'noindex,nofollow' : 'index,follow' }}">

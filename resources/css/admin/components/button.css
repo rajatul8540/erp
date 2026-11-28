@@ -1,0 +1,85 @@
+.admin-button,
+.admin-icon-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--theme-dark-green);
+    cursor: pointer;
+    transition: background .16s ease, border-color .16s ease, color .16s ease, transform .16s ease;
+}
+
+.admin-button {
+    min-height: 2.5rem;
+    gap: .5rem;
+    padding: 0 1rem;
+    border-radius: var(--radius-pill);
+    font-size: .75rem;
+    font-weight: 650;
+}
+
+.admin-button--primary {
+    background: var(--theme-primary);
+    box-shadow: var(--theme-shadow-primary);
+    color: var(--theme-background);
+}
+
+.admin-button--primary:hover {
+    background: var(--theme-dark-green);
+}
+
+.admin-button--secondary {
+    border-color: var(--theme-border-strong);
+    background: var(--theme-background);
+}
+
+.admin-button--secondary:hover {
+    border-color: var(--theme-primary);
+    background: var(--theme-light-green);
+}
+
+.admin-button:disabled {
+    opacity: .6;
+    cursor: wait;
+}
+
+.admin-icon-button {
+    position: relative;
+    width: 2.4375rem;
+    height: 2.4375rem;
+    flex: 0 0 auto;
+    border-radius: 50%;
+    color: var(--theme-dark-green);
+}
+
+.admin-icon-button:hover {
+    background: var(--theme-light-green);
+}
+
+.admin-notification__dot {
+    position: absolute;
+    top: .4375rem;
+    right: .5rem;
+    width: .5rem;
+    height: .5rem;
+    border: 1px solid var(--theme-background);
+    border-radius: 50%;
+    background: var(--theme-danger);
+}
+
+.analytics-more {
+    display: grid;
+    width: 1.875rem;
+    height: 1.875rem;
+    place-items: center;
+    border: 0;
+    border-radius: var(--theme-radius-sm);
+    background: transparent;
+    color: var(--theme-muted);
+    cursor: pointer;
+}
+
+.analytics-more:hover {
+    background: var(--theme-light-green);
+}

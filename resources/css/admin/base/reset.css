@@ -1,0 +1,27 @@
+.admin-shell,
+.admin-shell * {
+    box-sizing: border-box;
+}
+
+.admin-shell {
+    min-height: 100vh;
+    background: var(--theme-soft-background);
+    color: var(--theme-brand-text);
+    font-family: var(--theme-font-family);
+    font-size: .875rem;
+}
+
+.admin-shell button,
+.admin-shell input,
+.admin-shell select,
+.admin-shell textarea {
+    font: inherit;
+}
+
+.admin-shell button,
+.admin-shell a,
+.admin-shell input,
+.admin-shell select,
+.admin-shell textarea {
+    -webkit-tap-highlight-color: transparent;
+}

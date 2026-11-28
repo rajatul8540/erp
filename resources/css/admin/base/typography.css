@@ -1,0 +1,18 @@
+.admin-shell h1,
+.admin-shell h2,
+.admin-shell h3,
+.admin-shell p {
+    margin-top: 0;
+}
+
+.admin-shell h1,
+.admin-shell h2,
+.admin-shell h3 {
+    color: var(--theme-dark-green);
+    font-family: var(--theme-font-family);
+    letter-spacing: -.035em;
+}
+
+.admin-shell p {
+    color: var(--theme-muted);
+}

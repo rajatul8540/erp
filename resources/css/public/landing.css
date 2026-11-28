@@ -1,0 +1,15 @@
+.hero-background {
+    background: var(--theme-gradient-hero);
+}
+
+.cta-glow {
+    background: var(--theme-gradient-cta);
+}
+
+.solution-overlay {
+    background: linear-gradient(to top, color-mix(in srgb, var(--theme-solution-overlay) 90%, transparent), color-mix(in srgb, var(--theme-solution-overlay) 28%, transparent) 55%, color-mix(in srgb, var(--theme-solution-overlay) 5%, transparent));
+}
+
+.sustainability-image {
+    background: var(--theme-sustainability-image);
+}

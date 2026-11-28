@@ -1,0 +1,39 @@
+.admin-modal-backdrop {
+    position: fixed;
+    z-index: 80;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    padding: 1rem;
+    background: var(--theme-overlay);
+}
+
+.admin-modal {
+    width: min(100%, 36rem);
+    max-height: min(90vh, 52rem);
+    overflow: auto;
+    border: 1px solid var(--theme-border);
+    border-radius: var(--radius-card);
+    background: var(--theme-background);
+    box-shadow: var(--theme-shadow-login-card);
+}
+
+.admin-modal__header,
+.admin-modal__footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+    border-bottom: 1px solid var(--theme-border);
+}
+
+.admin-modal__footer {
+    justify-content: flex-end;
+    border-top: 1px solid var(--theme-border);
+    border-bottom: 0;
+}
+
+.admin-modal__body {
+    padding: 1.25rem;
+}
